@@ -76,17 +76,19 @@ These screenshots use a test account and sample content.
 
 <a href="https://quantum-atom-lab-ap95671.pages.dev/"><img src="assets/projects/atomic.svg" width="100%" alt="Quantum Atom Lab draws atomic orbitals and supports interactive experiments"></a>
 
-An interactive scientific workspace for exploring all 118 elements, comparing 3D orbitals, and running browser experiments in molecular bonding, spectroscopy, and quantum measurement.
+An interactive computational science workspace for exploring all 118 elements, comparing 3D orbitals, and running experiments in molecular bonding, spectroscopy, and quantum dynamics.
 
 **Python · TypeScript · Three.js · WebGL**
 
-The 3.0 alpha browser edition is live on Cloudflare Pages and opens without sign-in. Advanced HF and DFT calculations run in the full local Python application.
+The public lab runs directly in the browser on Cloudflare Pages. The Live Atom development preview adds complete reference electron configurations, occupancy-weighted density, shell isolation, and separate Live Atom and Static Orbitals workspaces. The full local Python edition supports advanced Hartree–Fock and density functional theory calculations.
 
-[Live lab](https://quantum-atom-lab-ap95671.pages.dev/) · [Source repository](https://github.com/Ap-95671/atomic-model) · [Deployed source branch](https://github.com/Ap-95671/atomic-model/tree/codex/cloudflare-pages-demo) · [Project board](https://github.com/users/Ap-95671/projects/4)
+The Live Atom candidate passed scientific and browser CI and is in draft review. [Validation run](https://github.com/Ap-95671/atomic-model/actions/runs/46601925700)
 
-[![Quantum Atom Lab compares the hydrogen 1s and 2p orbitals at the same physical scale](assets/projects/quantum-atom-lab-orbital-comparison.png)](https://quantum-atom-lab-ap95671.pages.dev/#lab=compare)
+[Live lab](https://quantum-atom-lab-ap95671.pages.dev/) · [Source repository](https://github.com/Ap-95671/atomic-model) · [Live Atom development preview](https://github.com/Ap-95671/atomic-model/pull/12) · [Project board](https://github.com/users/Ap-95671/projects/4)
 
-Orbital comparison shown in the local application.
+[![Live Atom development preview showing the occupied subshells and combined electron density of neutral iron](https://raw.githubusercontent.com/Ap-95671/atomic-model/3b8f75a97ab776634b4e49f554235d300a128194/docs/screenshots/preview-live-atom.jpg)](https://github.com/Ap-95671/atomic-model/pull/12)
+
+Captured from the Live Atom development preview. The displayed density uses a screened independent-orbital model.
 
 ## Research
 
