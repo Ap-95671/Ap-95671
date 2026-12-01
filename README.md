@@ -5,7 +5,7 @@
 
 I’m **Abhishek**, a computer science undergraduate building backend services, full-stack applications and tools for exploring data. I like working across the API, data model and interface—and understanding what happens when a system fails.
 
-[Projects](#featured-projects) · [Languages & tools](#languages--tools) · [Current focus](#research--current-focus) · [Connect](#connect) · [Static header](assets/header-static.svg)
+[Projects](#featured-projects) · [Languages & tools](#languages--tools) · [Open source](#open-source-contributions) · [Current focus](#research--current-focus) · [Connect](#connect) · [Static header](assets/header-static.svg)
 
 ## Languages & tools
 
@@ -89,6 +89,12 @@ The Live Atom candidate passed scientific and browser CI and is in draft review.
 [![Live Atom development preview showing the occupied subshells and combined electron density of neutral iron](https://raw.githubusercontent.com/Ap-95671/atomic-model/3b8f75a97ab776634b4e49f554235d300a128194/docs/screenshots/preview-live-atom.jpg)](https://github.com/Ap-95671/atomic-model/pull/12)
 
 Captured from the Live Atom development preview. The displayed density uses a screened independent-orbital model.
+
+## Open-source contributions
+
+- [Spring Batch #5679](https://github.com/spring-projects/spring-batch/pull/5679) fixes late binding for scoped beans in child application contexts. The maintainer rebased the fix and regression test onto `main`. [Upstream commit](https://github.com/spring-projects/spring-batch/commit/d8035ddbcdc8d83e87d9e36021aa4430f3ae42b5)
+- [Apache Arrow Java #1507](https://github.com/apache/arrow-java/pull/1507) adds support for `DriverManager` login deadlines in Flight SQL JDBC and cleans up abandoned connections. [Merged commit](https://github.com/apache/arrow-java/commit/758fb56b8e62707551881efc9441e9e9a882088d)
+- [Apache Fineract #6980](https://github.com/apache/fineract/pull/6980) fixes warnings in the generated Feign and Retrofit clients and adds a Feign query encoding regression test. [Merged contribution commit](https://github.com/apache/fineract/commit/40a55b1ecf645d2bf512b5f258a5b930cc79fbeb)
 
 ## Research
 
